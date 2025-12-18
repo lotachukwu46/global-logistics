@@ -9,8 +9,6 @@ export default function AboutUs() {
   const founder = {
     name: "Michael Aidoo",
     role: "Founder & Chief Executive Officer",
-    photo:
-      "https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=400&q=80",
     bio: `
 Michael Aidoo is the Founder and Chief Executive Officer of Mcaide Travel & Global Logistics.
 He holds a Master’s Degree in Advanced Hospitality Management, with specialization in
@@ -34,7 +32,7 @@ global partnerships and delivering reliable, high-quality travel and logistics s
     },
     {
       title: "ISO 9001 Compliance",
-      logo: "https://images.unsplash.com/photo-1581091215367-59ab6b7c1f45?auto=format&fit=crop&w=200&q=80",
+      logo: "https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=400&q=80",
     },
   ];
 
@@ -114,22 +112,18 @@ global partnerships and delivering reliable, high-quality travel and logistics s
           </motion.h2>
 
           <motion.div
-            className="grid gap-10 md:grid-cols-2 items-center bg-white p-8 rounded-xl border"
+            className="grid gap-10  items-center bg-white p-8 rounded-xl border"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeUp}
           >
-            <img
-              src={founder.photo}
-              alt={founder.name}
-              className="w-48 h-48 rounded-full object-cover mx-auto"
-            />
-
             <div>
-              <h3 className="text-2xl font-bold">{founder.name}</h3>
-              <p className="text-primary font-semibold mb-4">{founder.role}</p>
-              <p className="text-gray-700 leading-relaxed whitespace-pre-line">
+              <h3 className="text-2xl font-bold text-center">{founder.name}</h3>
+              <p className="text-primary font-semibold mb-4 text-center">
+                {founder.role}
+              </p>
+              <p className="text-gray-700 text-center leading-relaxed whitespace-pre-line">
                 {founder.bio}
               </p>
             </div>
