@@ -14,7 +14,7 @@ const fadeUp = {
   visible: { opacity: 1, y: 0 },
 };
 
-const VisaAssistance = () => {
+export default function VisaAssistance() {
   return (
     <main className="w-full text-gray-800">
       {/* HERO */}
@@ -29,22 +29,23 @@ const VisaAssistance = () => {
           >
             <span className="inline-flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full text-sm mb-6">
               <Globe size={16} />
-              Visa Assistance Services
+              Visa & Immigration Support
             </span>
 
             <h1 className="text-4xl md:text-5xl font-bold mb-4">
-              Professional Visa Support for Global Travel
+              Visa Applications Done Properly
             </h1>
 
             <p className="text-lg md:text-xl max-w-3xl mx-auto text-gray-200">
-              From tourist visits to study and work visas, we guide you through
-              the entire application process with accuracy and compliance.
+              We help individuals and families apply for tourist, study, and
+              work visas with accuracy, compliance, and professional guidance
+              from start to finish.
             </p>
           </motion.div>
         </div>
       </section>
 
-      {/* VISA TYPES */}
+      {/* VISA SERVICES */}
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-6 max-w-7xl">
           <motion.h2
@@ -54,99 +55,99 @@ const VisaAssistance = () => {
             viewport={{ once: true }}
             className="text-3xl font-bold text-center mb-12"
           >
-            Visa Categories We Handle
+            Visa Services We Provide
           </motion.h2>
 
           <div className="grid md:grid-cols-3 gap-8">
-            {/* Tourist Visa */}
+            {/* Tourist */}
             <motion.div
               variants={fadeUp}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
-              className="bg-white rounded-xl shadow-lg p-8 border"
+              className="bg-white rounded-xl border shadow-lg p-8"
             >
               <FileText className="text-blue-600 mb-4" size={36} />
               <h3 className="text-xl font-bold mb-3">Tourist Visas</h3>
               <p className="text-gray-600 mb-4">
-                Assistance for short-term travel, holidays, family visits, and
-                sightseeing across multiple destinations.
+                Short-term travel visas for holidays, family visits, and
+                business-related travel.
               </p>
 
               <ul className="space-y-2 text-sm text-gray-700">
-                <li className="flex items-center gap-2">
+                <li className="flex gap-2">
                   <CheckCircle size={16} className="text-green-600" />
-                  Application form preparation
+                  Application form completion
                 </li>
-                <li className="flex items-center gap-2">
+                <li className="flex gap-2">
                   <CheckCircle size={16} className="text-green-600" />
-                  Document & financial review
+                  Financial & supporting document checks
                 </li>
-                <li className="flex items-center gap-2">
+                <li className="flex gap-2">
                   <CheckCircle size={16} className="text-green-600" />
                   Embassy appointment guidance
                 </li>
               </ul>
             </motion.div>
 
-            {/* Student Visa */}
+            {/* Student */}
             <motion.div
               variants={fadeUp}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
-              className="bg-white rounded-xl shadow-lg p-8 border"
+              className="bg-white rounded-xl border shadow-lg p-8"
             >
               <GraduationCap className="text-blue-600 mb-4" size={36} />
               <h3 className="text-xl font-bold mb-3">Student Visas</h3>
               <p className="text-gray-600 mb-4">
-                End-to-end support for students pursuing education abroad at
-                universities, colleges, and language institutions.
+                Support for students applying to universities, colleges, and
+                language schools abroad.
               </p>
 
               <ul className="space-y-2 text-sm text-gray-700">
-                <li className="flex items-center gap-2">
+                <li className="flex gap-2">
                   <CheckCircle size={16} className="text-green-600" />
-                  Admission & offer letter review
+                  School & offer letter review
                 </li>
-                <li className="flex items-center gap-2">
+                <li className="flex gap-2">
                   <CheckCircle size={16} className="text-green-600" />
                   Proof of funds & sponsorship guidance
                 </li>
-                <li className="flex items-center gap-2">
+                <li className="flex gap-2">
                   <CheckCircle size={16} className="text-green-600" />
-                  Visa interview preparation
+                  Interview & biometrics preparation
                 </li>
               </ul>
             </motion.div>
 
-            {/* Work Visa */}
+            {/* Work */}
             <motion.div
               variants={fadeUp}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
-              className="bg-white rounded-xl shadow-lg p-8 border"
+              className="bg-white rounded-xl border shadow-lg p-8"
             >
               <Briefcase className="text-blue-600 mb-4" size={36} />
-              <h3 className="text-xl font-bold mb-3">Work Visas</h3>
+              <h3 className="text-xl font-bold mb-3">Work Visas & Permits</h3>
               <p className="text-gray-600 mb-4">
-                Professional assistance for employment-based visas and work
-                permits in approved countries.
+                Employment-based visa and work permit support for approved
+                destinations.
               </p>
 
               <ul className="space-y-2 text-sm text-gray-700">
-                <li className="flex items-center gap-2">
+                <li className="flex gap-2">
                   <CheckCircle size={16} className="text-green-600" />
-                  Eligibility & job offer assessment
+                  Eligibility assessment
                 </li>
-                <li className="flex items-center gap-2">
+                <li className="flex gap-2">
                   <CheckCircle size={16} className="text-green-600" />
                   Employer & permit documentation
                 </li>
-                <li className="flex items-center gap-2">
+                <li className="flex gap-2">
                   <CheckCircle size={16} className="text-green-600" />
-                  Application tracking & follow-up
+                  Application monitoring & follow-up
                 </li>
               </ul>
             </motion.div>
@@ -164,34 +165,89 @@ const VisaAssistance = () => {
             viewport={{ once: true }}
             className="text-3xl font-bold mb-6"
           >
-            Our Visa Support Process
+            How We Handle Your Application
           </motion.h2>
 
           <p className="text-gray-700 mb-10 max-w-3xl mx-auto">
-            We follow a structured, compliant approach to ensure your
-            application meets embassy and immigration requirements.
+            Our process is structured to reduce errors, delays, and avoidable
+            refusals.
           </p>
 
           <div className="grid md:grid-cols-3 gap-8">
             <div className="p-6 border rounded-xl">
-              <h4 className="font-bold mb-2">1. Eligibility Review</h4>
+              <h4 className="font-bold mb-2">1. Assessment</h4>
               <p className="text-sm text-gray-600">
-                We assess your profile and advise on the most suitable visa
+                We review your profile and advise on the most realistic visa
                 option.
               </p>
             </div>
             <div className="p-6 border rounded-xl">
               <h4 className="font-bold mb-2">2. Documentation</h4>
               <p className="text-sm text-gray-600">
-                We guide you on required documents and review them for accuracy.
+                Required documents are reviewed for accuracy and compliance.
               </p>
             </div>
             <div className="p-6 border rounded-xl">
-              <h4 className="font-bold mb-2">3. Submission & Follow-up</h4>
+              <h4 className="font-bold mb-2">3. Submission</h4>
               <p className="text-sm text-gray-600">
-                Support through submission, biometrics, and interview stages.
+                Guidance through submission, biometrics, interviews, and
+                follow-up.
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* EXPERTS */}
+      <section className="py-20 bg-gray-50">
+        <div className="container mx-auto px-6 max-w-7xl">
+          <motion.h2
+            variants={fadeUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            className="text-3xl font-bold text-center mb-12"
+          >
+            Our Visa Experts
+          </motion.h2>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            <Expert
+              name="Isaac Asare"
+              title="UK & Global Visa Document Specialist"
+              services={[
+                "UK visas (work, study, family, tourism)",
+                "International visas (US, Canada, Australia)",
+                "Document preparation & review",
+                "Application tracking",
+              ]}
+              contact="CV_sirIke@mcaidelogistics.com | +233200994893"
+            />
+
+            <Expert
+              name="Mr. Osei Samuel"
+              title="Canada, UK, USA & Schengen Study Visa Expert"
+              services={[
+                "Study visas & school placement",
+                "Passport services",
+                "Land documentation",
+                "Birth certificate processing",
+                "Global visa assistance",
+              ]}
+              contact="mcaidelogistics@gmail.com | +233247240343"
+            />
+
+            <Expert
+              name="Dudkina Alyona"
+              title="Work Permit & Schengen Study Visa Specialist"
+              services={[
+                "Work permits",
+                "Schengen study visas",
+                "School applications",
+                "Civil & passport documentation",
+              ]}
+              contact="mcaidelogistics@gmail.com | +233206435188"
+            />
           </div>
         </div>
       </section>
@@ -206,11 +262,12 @@ const VisaAssistance = () => {
             viewport={{ once: true }}
             className="text-3xl font-bold mb-4"
           >
-            Start Your Visa Application the Right Way
+            Ready to Begin Your Visa Application?
           </motion.h2>
 
           <p className="text-lg mb-8 opacity-90">
-            Avoid delays and rejections. Speak with our visa consultants today.
+            Speak with a qualified consultant and get clear guidance before you
+            apply.
           </p>
 
           <Link
@@ -223,6 +280,19 @@ const VisaAssistance = () => {
       </section>
     </main>
   );
-};
+}
 
-export default VisaAssistance;
+function Expert({ name, title, services, contact }) {
+  return (
+    <div className="bg-white rounded-xl border shadow-lg p-8">
+      <h3 className="text-xl font-bold mb-2">{name}</h3>
+      <p className="text-sm text-blue-700 font-semibold mb-3">{title}</p>
+      <ul className="text-sm text-gray-700 space-y-2 mb-4">
+        {services.map((s, i) => (
+          <li key={i}>• {s}</li>
+        ))}
+      </ul>
+      <p className="text-sm text-gray-600">{contact}</p>
+    </div>
+  );
+}

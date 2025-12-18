@@ -6,36 +6,35 @@ const fadeUp = {
 };
 
 export default function AboutUs() {
-  const team = [
-    {
-      name: "Jane Doe",
-      role: "CEO & Founder",
-      photo: "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
-    },
-    {
-      name: "Mark Smith",
-      role: "Head of Travel Operations",
-      photo: "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
-    },
-    {
-      name: "Alice Johnson",
-      role: "Logistics Lead",
-      photo: "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
-    },
-  ];
+  const founder = {
+    name: "Michael Aidoo",
+    role: "Founder & Chief Executive Officer",
+    photo:
+      "https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=400&q=80",
+    bio: `
+Michael Aidoo is the Founder and Chief Executive Officer of Mcaide Travel & Global Logistics.
+He holds a Master’s Degree in Advanced Hospitality Management, with specialization in
+Tourism and Aviation.
+
+With strong expertise in travel management, aviation services, tourism development, and
+global logistics, Michael leads the company with a clear focus on professionalism,
+operational efficiency, and customer satisfaction. He is committed to building trusted
+global partnerships and delivering reliable, high-quality travel and logistics solutions.
+    `,
+  };
 
   const certifications = [
     {
       title: "IATA Licensed",
-      logo: "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      logo: "https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=200&q=80",
     },
     {
       title: "Global Logistics Certified",
-      logo: "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      logo: "https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&fit=crop&w=200&q=80",
     },
     {
-      title: "ISO 9001",
-      logo: "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      title: "ISO 9001 Compliance",
+      logo: "https://images.unsplash.com/photo-1581091215367-59ab6b7c1f45?auto=format&fit=crop&w=200&q=80",
     },
   ];
 
@@ -46,10 +45,10 @@ export default function AboutUs() {
         className="relative min-h-[60vh] flex items-center bg-cover bg-center"
         style={{
           backgroundImage:
-            "url('https://images.unsplash.com/photo-1542291026-7eec264c27ff')",
+            "url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80')",
         }}
       >
-        <div className="absolute inset-0 bg-black/65" />
+        <div className="absolute inset-0 bg-black/70" />
         <div className="relative z-10 container mx-auto px-4 text-center text-white">
           <motion.h1
             className="text-3xl md:text-5xl font-extrabold mb-4"
@@ -57,7 +56,7 @@ export default function AboutUs() {
             animate="visible"
             variants={fadeUp}
           >
-            About GlobalVoyage
+            About Mcaide Travel & Global Logistics
           </motion.h1>
           <motion.p
             className="text-base md:text-xl max-w-2xl mx-auto text-gray-200"
@@ -66,8 +65,8 @@ export default function AboutUs() {
             variants={fadeUp}
             transition={{ delay: 0.1 }}
           >
-            A structured travel and logistics company with a clear focus:
-            reliable journeys and compliant global movement.
+            A structured travel and logistics company focused on compliant
+            global movement and reliable international services.
           </motion.p>
         </div>
       </section>
@@ -92,83 +91,54 @@ export default function AboutUs() {
             variants={fadeUp}
             transition={{ delay: 0.1 }}
           >
-            GlobalVoyage operates at the intersection of travel, visas, and
-            logistics. We prioritize compliance, clarity, and operational
-            efficiency — no shortcuts, no guesswork.
+            Mcaide Travel & Global Logistics operates at the intersection of
+            international travel, visa facilitation, and logistics. We
+            prioritize compliance, clarity, and operational excellence —
+            eliminating risk, delays, and uncertainty for individuals and
+            businesses.
           </motion.p>
         </div>
       </section>
 
-      {/* VISION & MISSION */}
+      {/* FOUNDER */}
       <section className="py-16 bg-gray-50">
-        <div className="container mx-auto px-4 max-w-6xl grid gap-10 md:grid-cols-2">
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            variants={fadeUp}
-          >
-            <h3 className="text-xl md:text-3xl font-bold mb-4">Our Vision</h3>
-            <p className="text-gray-700 leading-relaxed">
-              To become a dependable global partner for individuals and
-              businesses navigating international travel and logistics.
-            </p>
-          </motion.div>
-
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            variants={fadeUp}
-            transition={{ delay: 0.1 }}
-          >
-            <h3 className="text-xl md:text-3xl font-bold mb-4">Our Mission</h3>
-            <p className="text-gray-700 leading-relaxed">
-              To deliver structured, transparent, and compliant services that
-              reduce risk and eliminate uncertainty across borders.
-            </p>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* TEAM */}
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-4 max-w-6xl text-center">
+        <div className="container mx-auto px-4 max-w-5xl">
           <motion.h2
-            className="text-2xl md:text-4xl font-bold mb-12"
+            className="text-2xl md:text-4xl font-bold mb-12 text-center"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeUp}
           >
-            Leadership & Operations Team
+            Leadership
           </motion.h2>
 
-          <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-3">
-            {team.map((member, i) => (
-              <motion.div
-                key={member.name}
-                className="bg-gray-50 p-6 rounded-xl border"
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ delay: i * 0.1 }}
-                viewport={{ once: true }}
-              >
-                <img
-                  src={member.photo}
-                  alt={member.name}
-                  className="w-28 h-28 mx-auto rounded-full mb-4 object-cover"
-                />
-                <h4 className="font-bold text-lg">{member.name}</h4>
-                <p className="text-primary text-sm">{member.role}</p>
-              </motion.div>
-            ))}
-          </div>
+          <motion.div
+            className="grid gap-10 md:grid-cols-2 items-center bg-white p-8 rounded-xl border"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUp}
+          >
+            <img
+              src={founder.photo}
+              alt={founder.name}
+              className="w-48 h-48 rounded-full object-cover mx-auto"
+            />
+
+            <div>
+              <h3 className="text-2xl font-bold">{founder.name}</h3>
+              <p className="text-primary font-semibold mb-4">{founder.role}</p>
+              <p className="text-gray-700 leading-relaxed whitespace-pre-line">
+                {founder.bio}
+              </p>
+            </div>
+          </motion.div>
         </div>
       </section>
 
       {/* CERTIFICATIONS */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-white">
         <div className="container mx-auto px-4 max-w-5xl text-center">
           <motion.h2
             className="text-2xl md:text-4xl font-bold mb-10"
@@ -184,11 +154,11 @@ export default function AboutUs() {
             {certifications.map((c, i) => (
               <motion.div
                 key={c.title}
+                className="flex flex-col items-center gap-3"
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ delay: i * 0.1 }}
                 viewport={{ once: true }}
-                className="flex flex-col items-center gap-3"
               >
                 <img
                   src={c.logo}
@@ -223,7 +193,7 @@ export default function AboutUs() {
           variants={fadeUp}
           transition={{ delay: 0.1 }}
         >
-          Structured processes, verified partners, and full transparency —
+          Structured processes, verified partners, and transparent operations —
           exactly how international services should work.
         </motion.p>
         <motion.a

@@ -1,63 +1,54 @@
-import {
-  Facebook,
-  Instagram,
-  Mail,
-  MapPin,
-  Phone,
-  Twitter,
-} from "lucide-react";
+import { Facebook, Instagram, Mail, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
 
 export default function Footer() {
   return (
-    <footer className="bg-gray-900 text-gray-200 py-12">
-      <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
-        {/* Company Info */}
+    <footer className="bg-gray-900 text-gray-300">
+      <div className="container mx-auto px-6 py-14 grid grid-cols-1 md:grid-cols-4 gap-10">
+        {/* Brand */}
         <div>
-          <h2 className="text-xl font-bold mb-4 text-white">GlobalVisa</h2>
-          <p className="text-gray-400 mb-2">
-            Simplifying your travel, work permits, and logistics services
-            globally.
+          <h2 className="text-2xl font-bold text-white mb-3">
+            MCAIDE Logistics
+          </h2>
+          <p className="text-sm text-gray-400 leading-relaxed mb-4">
+            Professional visa assistance, work permits, travel support, and
+            logistics services handled with accuracy and compliance.
           </p>
-          <div className="flex items-center gap-2 mt-2">
-            <MapPin className="w-4 h-4" />{" "}
-            <span>123 Main St, Lagos, Nigeria</span>
-          </div>
-          <div className="flex items-center gap-2 mt-2">
-            <Phone className="w-4 h-4" /> <span>+234 123 456 7890</span>
-          </div>
-          <div className="flex items-center gap-2 mt-2">
-            <Mail className="w-4 h-4" /> <span>info@globalvisa.com</span>
+
+          <div className="space-y-2 text-sm">
+            <div className="flex items-center gap-2">
+              <Phone size={16} />
+              <span>+233 200 994 893</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Mail size={16} />
+              <span>mcaidelogistics@gmail.com</span>
+            </div>
           </div>
         </div>
 
-        {/* Quick Links */}
+        {/* Navigation */}
         <div>
-          <h3 className="font-semibold mb-4 text-white">Quick Links</h3>
-          <ul className="space-y-2">
+          <h3 className="text-white font-semibold mb-4">Company</h3>
+          <ul className="space-y-2 text-sm">
             <li>
-              <Link to="/" className="hover:text-primary">
+              <Link to="/" className="hover:text-white">
                 Home
               </Link>
             </li>
             <li>
-              <Link to="/about" className="hover:text-primary">
+              <Link to="/about" className="hover:text-white">
                 About Us
               </Link>
             </li>
             <li>
-              <Link to="/work-permits" className="hover:text-primary">
-                Work Permits
+              <Link to="/consultation" className="hover:text-white">
+                Consultation
               </Link>
             </li>
             <li>
-              <Link to="/travel-services" className="hover:text-primary">
-                Travel Services
-              </Link>
-            </li>
-            <li>
-              <Link to="/logistics" className="hover:text-primary">
-                Logistics
+              <Link to="/payments" className="hover:text-white">
+                Payments
               </Link>
             </li>
           </ul>
@@ -65,60 +56,64 @@ export default function Footer() {
 
         {/* Services */}
         <div>
-          <h3 className="font-semibold mb-4 text-white">Services</h3>
-          <ul className="space-y-2">
+          <h3 className="text-white font-semibold mb-4">Services</h3>
+          <ul className="space-y-2 text-sm">
             <li>
-              <Link to="/consultation" className="hover:text-primary">
-                Consultation
+              <Link to="/work-permits" className="hover:text-white">
+                Work Permits
               </Link>
             </li>
             <li>
-              <Link to="/credential-evaluation" className="hover:text-primary">
+              <Link to="/travel-services/flights" className="hover:text-white">
+                Travel Services
+              </Link>
+            </li>
+            <li>
+              <Link to="/credential-evaluation" className="hover:text-white">
                 Credential Evaluation
               </Link>
             </li>
             <li>
-              <Link to="/payments" className="hover:text-primary">
-                Payments
-              </Link>
-            </li>
-            <li>
-              <Link to="/track-shipment" className="hover:text-primary">
-                Track Shipment
+              <Link to="/logistics" className="hover:text-white">
+                Logistics
               </Link>
             </li>
           </ul>
         </div>
 
-        {/* Social & Newsletter */}
+        {/* Social */}
         <div>
-          <h3 className="font-semibold mb-4 text-white">Stay Connected</h3>
-          <div className="flex gap-4 mb-4">
-            <a href="#" className="hover:text-primary">
-              <Facebook className="w-5 h-5" />
+          <h3 className="text-white font-semibold mb-4">Connect</h3>
+
+          <div className="flex gap-4 mb-6">
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-white"
+            >
+              <Facebook />
             </a>
-            <a href="#" className="hover:text-primary">
-              <Instagram className="w-5 h-5" />
-            </a>
-            <a href="#" className="hover:text-primary">
-              <Twitter className="w-5 h-5" />
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-white"
+            >
+              <Instagram />
             </a>
           </div>
-          <form className="flex flex-col gap-2">
-            <input
-              type="email"
-              placeholder="Subscribe to newsletter"
-              className="px-3 py-2 rounded bg-gray-800 border border-gray-700 text-gray-200 focus:outline-none focus:border-primary"
-            />
-            <button className="bg-primary text-white py-2 rounded hover:bg-primary/90">
-              Subscribe
-            </button>
-          </form>
+
+          <p className="text-xs text-gray-400 leading-relaxed">
+            For enquiries, consultations, or document reviews, contact us
+            directly via phone or email.
+          </p>
         </div>
       </div>
 
-      <div className="mt-8 border-t border-gray-700 pt-4 text-center text-gray-500 text-sm">
-        © {new Date().getFullYear()} GlobalVisa. All rights reserved.
+      {/* Bottom */}
+      <div className="border-t border-gray-800 py-4 text-center text-xs text-gray-500">
+        © {new Date().getFullYear()} MCAIDE Logistics. All rights reserved.
       </div>
     </footer>
   );
