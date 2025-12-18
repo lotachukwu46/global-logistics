@@ -9,16 +9,10 @@ export default function AboutUs() {
   const founder = {
     name: "Michael Aidoo",
     role: "Founder & Chief Executive Officer",
-    bio: `
-Michael Aidoo is the Founder and Chief Executive Officer of Mcaide Travel & Global Logistics.
-He holds a Master’s Degree in Advanced Hospitality Management, with specialization in
-Tourism and Aviation.
-
-With strong expertise in travel management, aviation services, tourism development, and
-global logistics, Michael leads the company with a clear focus on professionalism,
-operational efficiency, and customer satisfaction. He is committed to building trusted
-global partnerships and delivering reliable, high-quality travel and logistics solutions.
-    `,
+    bio: [
+      "Michael Aidoo is the Founder and Chief Executive Officer of Mcaide Travel & Global Logistics. He holds a Master’s Degree in Advanced Hospitality Management, with specialization in Tourism and Aviation.",
+      "With strong expertise in travel management, aviation services, tourism development, and global logistics, Michael leads the company with a clear focus on professionalism, operational efficiency, and customer satisfaction. He is committed to building trusted global partnerships and delivering reliable, high-quality travel and logistics solutions.",
+    ],
   };
 
   const certifications = [
@@ -99,33 +93,43 @@ global partnerships and delivering reliable, high-quality travel and logistics s
       </section>
 
       {/* FOUNDER */}
-      <section className="py-16 bg-gray-50">
-        <div className="container mx-auto px-4 max-w-5xl">
-          <motion.h2
-            className="text-2xl md:text-4xl font-bold mb-12 text-center"
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            variants={fadeUp}
-          >
-            Leadership
-          </motion.h2>
-
+      <section className="py-20 bg-gray-50">
+        <div className="container mx-auto px-4">
           <motion.div
-            className="grid gap-10  items-center bg-white p-8 rounded-xl border"
+            className="max-w-3xl mx-auto text-center"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeUp}
           >
-            <div>
-              <h3 className="text-2xl font-bold text-center">{founder.name}</h3>
-              <p className="text-primary font-semibold mb-4 text-center">
-                {founder.role}
-              </p>
-              <p className="text-gray-700 text-center leading-relaxed whitespace-pre-line">
-                {founder.bio}
-              </p>
+            <span className="text-primary font-bold tracking-widest uppercase text-sm mb-4 block">
+              Leadership
+            </span>
+            <h2 className="text-3xl md:text-4xl font-bold mb-8">Our Founder</h2>
+
+            <div className="bg-white p-10 md:p-16 rounded-2xl shadow-sm border border-gray-100 relative">
+              {/* Decorative Quote Mark */}
+              <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center text-2xl serif">
+                "
+              </div>
+
+              <div className="space-y-6">
+                {founder.bio.map((paragraph, idx) => (
+                  <p
+                    key={idx}
+                    className="text-gray-600 text-lg leading-relaxed italic"
+                  >
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+
+              <div className="mt-10 pt-8 border-t border-gray-100">
+                <h3 className="text-xl font-bold text-gray-900">
+                  {founder.name}
+                </h3>
+                <p className="text-primary font-medium">{founder.role}</p>
+              </div>
             </div>
           </motion.div>
         </div>
